@@ -1,0 +1,17 @@
+.claude/state/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+dist/
+build/
+coverage/
+htmlcov/
+test-results/
+.env
+.env.*
+!.env.example
+.DS_Store
+*.egg-info/
