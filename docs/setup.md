@@ -1,19 +1,24 @@
 # Setup
 
-This repository is intended to use Python with `uv`.
+This repository uses Python with `uv`.
 
-The application scaffold will define the exact setup commands once `pyproject.toml`
-is added. Until then, confirm the baseline with:
+Install dependencies:
 
 ```bash
-git status --short --branch
-git remote -v
-uv --version
-python3 --version
+uv sync
 ```
 
-Expected remote:
+Run tests:
 
-```text
-git@github.com:clovis1122/job-analyzer.git
+```bash
+uv run pytest
 ```
+
+Run the web app:
+
+```bash
+export OPENROUTER_API_KEY="..."
+uv run uvicorn job_analyzer.web.app:app --reload
+```
+
+The app listens on <http://127.0.0.1:8000> by default.
